@@ -12,7 +12,8 @@ Live site: https://fedi-14.github.io/mscai_essex/
     `launch-into-computing.html`, 
     `understanding-ai.html`, 
     `numerical-analysis.html`, 
-    `intelligent-agents.html`
+    `intelligent-agents.html`,
+    `machine-learning`
 
 --- How it is built ----
 
