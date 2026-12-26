@@ -54,21 +54,27 @@
       <h3>Unit 4: Linear regression with scikit-learn</h3>
       <p>The seminar&rsquo;s first model explained 51% of the differences in GDP. It looked like a result. But the gaps had been filled with averages that included rows like &ldquo;World&rdquo; and income groups, which even gave Aruba 28 million people. Without those rows, it fell to 21%, and with GDP per person the link almost disappeared. A model seems great until it is challenged. I now check what is in the data before I trust a score. <em>(Outcomes 2, 3)</em></p>
       <h3>Unit 5: Clustering</h3>
+      <div class="task">
+      <h4>e-Portfolio task</h4>
       <p>Similar means close, and close depends on how you measure distance. I worked out Jaccard by hand. Recommenders use the same idea: suggest what similar users liked. <em>(Outcome 3)</em></p>
             <p><strong>Jaccard distance, by hand.</strong> I left gender out, as neither M nor F means &ldquo;present&rdquo;. The page does not say what A means, so I read it as absent. Y and P count as 1, N and A as 0, and columns where both have 0 are not counted.</p>
       <p>Jack, Mary: (0 + 1) / (2 + 0 + 1) = 0.33<br>
       Jack, Jim: (1 + 1) / (1 + 1 + 1) = 0.67<br>
       Jim, Mary: (1 + 2) / (1 + 1 + 2) = 0.75</p>
       <p>Jack and Mary are the most alike. Counting the shared &ldquo;no&rdquo; results too would make everyone look closer than they are.</p>
+      </div>
       <h3>Unit 6: Clustering with Python</h3>
       <p>A good score can point to the wrong answer. In the seminar, the scores preferred the wine grouping that matched the real labels far worse (70% against 97%). In our team project, I left out a feature with a higher silhouette (0.52 against 0.46), because its groups were just yes/no combinations. <em>(Outcomes 3, 4)</em></p>
       <h3>Unit 7: Artificial neural networks</h3>
       <p>One neuron draws one straight line, and XOR needs a hidden layer. The lecturecast&rsquo;s XOR network had no bias and didn&rsquo;t learn from its own weights. My deep learning model is this idea: a small network on top of the user and movie lists. <em>(Outcome 3)</em></p>
       <h3>Unit 8: Training a neural network</h3>
+      <div class="task">
+      <h4>e-Portfolio task</h4>
       <p>Training is walking down the error, step by step. In the seminar task, my matrix factorisation beat the simple baseline on stars but lost to plain popularity on the top 10. My final project found the same thing again, on all 5 folds. <em>(Outcome 3)</em></p>
             <p><strong>Seminar Task 1: comparing models.</strong> Yu et al. (2024) try to predict the cost of delivering an order. They test a deep learning model against four classical ones, on the same data. Their tables say the deep learning model wins, with an R² of 0.96. That number made me curious, so I read closely. The text quotes the training results as test results, and mixes up the models&rsquo; names. The last layer of their network cannot even output a cost. So I don&rsquo;t trust the win.</p>
       <p>My own project asks the same question for movie recommendations. I compared a classical model with a neural network, on the same data. The neural network was not better, it was slower (70 to 90 seconds per fold on my laptop), and it was not easier to explain.</p>
       <p><strong>Seminar Task 2: explaining a model.</strong> A recommender decides which movies a person sees first. If nobody can say why, the person cannot question it, and a habit like always pushing popular movies stays hidden. In my project, I used SHAP on a simpler copy of each model. Both cared most about the movie&rsquo;s average rating, then the user&rsquo;s. But SHAP explains the copy, not the real model, and they don&rsquo;t always agree: for one rating, my model said 3.6 and its copy 4.0. So at work, I would always show how well an explanation fits, and one case where it gets it wrong.</p>
+      </div>
       <h3>Unit 9: Convolutional neural networks</h3>
       <p>A model can be wrong and very sure of itself: 204 of my CNN&rsquo;s 1,145 mistakes came with over 90% confidence. Facial recognition shows what that costs when errors differ between groups (Wall, 2019). <em>(Outcomes 1, 3)</em></p>
       <h3>Unit 10: CNNs in practice</h3>

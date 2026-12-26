@@ -68,3 +68,6 @@ footer.site { margin-top: 48px; border-top: 1px solid var(--line); padding: 16px
   .page { grid-template-columns: 1fr; gap: 0; }
   .toc { position: static; margin-top: 20px; }
 }
+
+/* 12. e-Portfolio tasks: a white box, like the module list on the home page */
+.task { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 4px 16px; margin: 16px 0; max-width: 72ch; }
