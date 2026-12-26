@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Machine Learning: Fedi Ben Ali</title>
+  <meta name="description" content="Machine Learning e-Portfolio: main takeaways, learning outcomes, units, tasks, case studies, evidence and professional development.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="index.html">Fedi Ben Ali &middot; MSc Artificial Intelligence</a>
+  <nav class="site-nav"><a href="index.html">Home</a><a href="about-me.html">About me</a></nav>
+</div></header>
+<div class="wrap">
+  <h1>Machine Learning</h1>
+  <p class="lede">Module 5 &middot; University of Essex Online &middot; 2026&ndash;27 &middot; <a href="https://github.com/Fedi-14/movielens-classical-vs-deep" target="_blank" rel="noopener">Project repository</a> &middot; <a href="https://github.com/Fedi-14/mscai_essex" target="_blank" rel="noopener">e-Portfolio repository</a></p>
+</div>
+<div class="wrap page">
+  <nav class="toc" aria-label="On this page">
+    <p class="toc-title">On this page</p>
+    <ul>
+      <li><a href="#takeaways">Main takeaways</a></li>
+      <li><a href="#units">Units</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section id="takeaways">
+      <h2>Main takeaways</h2>
+      <p>Four things stay with me from this module.</p>
+      <p>First, a model seems great until it is challenged. In the Unit 2 seminar, the data showed no missing values until the &ldquo;?&rdquo; hiding in 6 rows appeared. In the Unit 4 seminar, a model explained 51% of GDP until the grouped rows were removed: then 21%. I saw the same thing in almost every unit, and in my own project.</p>
+      <p>Second, a metric answers one question, so I choose it from what the system does. My best model guessed stars closest, but a recommender shows a top 10, and there plain popularity did better.</p>
+      <p>Third, know your data before choosing a model. In my project, a table 93.7% empty decided much of what came after.</p>
+      <p>Fourth, the same habits work in a team and alone: as project lead in the team project, and then on my own, I pinned versions, kept a decision log and wrote down every problem.</p>
+      <h3>Learning outcomes</h3>
+      <table>
+        <tr><th>Outcome</th><th>Evidence</th></tr>
+        <tr><td>1. Legal, social, ethical and professional issues</td><td><a href="#units">Privacy in my data (929 of 943 users identifiable); facial recognition (Unit 9); two discussions</a></td></tr>
+        <tr><td>2. Datasets and their challenges</td><td><a href="#units">Hidden missing values (Unit 2); a table 93.7% empty in my project</a></td></tr>
+        <tr><td>3. Apply and judge ML techniques under uncertainty</td><td><a href="#units">Two models on 5 folds, a small gap tested fold by fold; SHAP on a copy of each model</a></td></tr>
+        <tr><td>4. Work in a virtual team</td><td><a href="#units">The Airbnb team report as project lead; my clustering part</a></td></tr>
+      </table>
+    </section>
+ 
+    <section id="units">
+      <h2>Units</h2>
+      <p>This is far from all I learned. Here is the one idea I would keep from each unit.</p>
+      <h3>Unit 1: Introduction to machine learning</h3>
+      <p>A program learns from examples instead of rules written by hand. In supervised learning, the answer is in the data, and my project is exactly that: the models learn from 100,000 ratings people already gave. The first seminar is also where I met Jupyter notebooks, the tool I used in every unit after. <em>(Outcomes 2, 3)</em></p>
+      <h3>Unit 2: Exploratory data analysis</h3>
+      <p>In the seminar, we explored the Auto MPG data live in a notebook, and the notebook itself impressed me: code, results and notes in one place. The data looked complete: <code>isnull()</code> found 0 missing values. Then horsepower turned out to be stored as text, and 6 rows held a &ldquo;?&rdquo;. Missing data can hide as a value. In my project, the first look showed a table 93.7% empty, and that shaped everything after. <em>(Outcome 2)</em></p>
+      <h3>Unit 3: Correlation and regression</h3>
+      <p>Correlation is not causation, and a line only works inside the data it learnt from. Least squares makes the squared errors as small as possible. My two models learn the same way. <em>(Outcome 3)</em></p>
+      <h3>Unit 4: Linear regression with scikit-learn</h3>
+      <p>The seminar&rsquo;s first model explained 51% of the differences in GDP. It looked like a result. But the gaps had been filled with averages that included rows like &ldquo;World&rdquo; and income groups, which even gave Aruba 28 million people. Without those rows, it fell to 21%, and with GDP per person the link almost disappeared. A model seems great until it is challenged. I now check what is in the data before I trust a score. <em>(Outcomes 2, 3)</em></p>
+      <h3>Unit 5: Clustering</h3>
+      <p>Similar means close, and close depends on how you measure distance. I worked out Jaccard by hand. Recommenders use the same idea: suggest what similar users liked. <em>(Outcome 3)</em></p>
+      <h3>Unit 6: Clustering with Python</h3>
+      <p>A good score can point to the wrong answer. In the seminar, the scores preferred the wine grouping that matched the real labels far worse (70% against 97%). In our team project, I left out a feature with a higher silhouette (0.52 against 0.46), because its groups were just yes/no combinations. <em>(Outcomes 3, 4)</em></p>
+      <h3>Unit 7: Artificial neural networks</h3>
+      <p>One neuron draws one straight line, and XOR needs a hidden layer. The lecturecast&rsquo;s XOR network had no bias and didn&rsquo;t learn from its own weights. My deep learning model is this idea: a small network on top of the user and movie lists. <em>(Outcome 3)</em></p>
+      <h3>Unit 8: Training a neural network</h3>
+      <p>Training is walking down the error, step by step. In the seminar task, my matrix factorisation beat the simple baseline on stars but lost to plain popularity on the top 10. My final project found the same thing again, on all 5 folds. <em>(Outcome 3)</em></p>
+      <h3>Unit 9: Convolutional neural networks</h3>
+      <p>A model can be wrong and very sure of itself: 204 of my CNN&rsquo;s 1,145 mistakes came with over 90% confidence. Facial recognition shows what that costs when errors differ between groups (Wall, 2019). <em>(Outcomes 1, 3)</em></p>
+      <h3>Unit 10: CNNs in practice</h3>
+      <p>One run is not a result. Changing only the seed moved my score from 70.8% to 67.3% on average over 3 seeds. Darker images dropped it from 69.6% to 55.6%. This is why my project only trusts a gap that holds on every fold. <em>(Outcomes 2, 3)</em></p>
+      <h3>Unit 11: Model selection and evaluation</h3>
+      <p>Accuracy can lie. A model that always said &ldquo;no&rdquo; scored 98.5% accuracy and an F1 of 0. The metric has to match the question, and the cost of each kind of error. <em>(Outcome 3)</em></p>
+      <h3>Unit 12: Industry 4.0 and machine learning</h3>
+      <p>Many published fault-detection results leak test data into training (Vieira et al., 2025), the same trap as the missing test line I caught in my own project. <em>(Outcomes 1, 3)</em></p>
+    </section>
+  </main>
+</div>
+<footer class="site"><div class="wrap">&copy; 2026 Fedi Ben Ali &middot; MSc Artificial Intelligence, University of Essex Online</div></footer>
+</body>
+</html>
+ 
