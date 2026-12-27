@@ -55,15 +55,16 @@
       <p>The seminar&rsquo;s first model explained 51% of the differences in GDP. It looked like a result. But the gaps had been filled with averages that included rows like &ldquo;World&rdquo; and income groups, which even gave Aruba 28 million people. Without those rows, it fell to 21%, and with GDP per person the link almost disappeared. A model seems great until it is challenged. I now check what is in the data before I trust a score. <em>(Outcomes 2, 3)</em></p>
       <div class="task">
       <h4>e-Portfolio task</h4>
-      <p><strong>Seminar preparation: the fuel consumption demo.</strong> I ran the demo step by step. Two cells stopped at once: newer pandas no longer skips text columns like the car brand, so I told it to use numbers only.</p>
+      <p><strong>Seminar preparation: the fuel consumption demo.</strong> I ran the demo step by step. Two cells stopped with the same error: newer pandas no longer skips text columns like the car brand. In both, I told it to use numbers only.</p>
       <figure>
         <img src="screenshots/u4_error_1.png" alt="ValueError: could not convert string to float: ACURA, from df.corr()" loading="lazy">
         <img src="screenshots/u4_error_2.png" alt="The same ValueError in the heatmap cell" loading="lazy" style="margin-top:8px">
         <figcaption>Newer pandas stops at the car brand, twice.</figcaption>
       </figure>
       <p>The steps follow Unit 3. The heatmap shows what moves with CO&#8322;: fuel consumption (0.89) and engine size (0.87). Then a straight line is fitted on engine size. What is new is testing that line on cars it has not seen.</p>
-      <p>That test went wrong: an average error of 9,933 g/km, for cars that emit 100 to 500. The model was given the wrong column to predict from. Fixed, the error was 23 g/km.</p>
-      <p>The last part fits a curve to China&rsquo;s GDP, but the module did not give that file, so I stopped there. Tasks A and B are in my Unit 4 takeaway above.</p> 
+      <p>That test was broken. The file&rsquo;s saved output shows an average error of 9,933 g/km, for cars that emit 100 to 500. The model was given the wrong column to predict from. Fixed, the error was 24 g/km.</p>
+      <p>The last part fits a curve to China&rsquo;s GDP, but the module did not give that file, so I stopped there.</p>
+      <p><strong>Tasks A and B.</strong> I compared each country&rsquo;s population with its GDP per person, 2001 to 2020. There is almost no link: r = &minus;0.07, and the line explains 0.5%.</p>
       </div>
       <h3>Unit 5: Clustering</h3>
       <div class="task">
