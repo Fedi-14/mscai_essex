@@ -80,6 +80,13 @@
       </div>
       <h3>Unit 6: Clustering with Python</h3>
       <p>A good score can point to the wrong answer. In the seminar, the scores preferred the wine grouping that matched the real labels far worse (70% against 97%). In our team project, I left out a feature with a higher silhouette (0.52 against 0.46), because its groups were just yes/no combinations. <em>(Outcomes 3, 4)</em></p>
+      <div class="task">
+      <h4>e-Portfolio task</h4>
+      <p><strong>Seminar preparation: the K-means demo.</strong> I ran the demo on 850 bank customers. It first stopped on a file path from someone else&rsquo;s laptop, so I pointed it to my own copy. Then it ran to the end, but the groups looked wrong.</p>
+      <p>The demo scales the data, then runs k-means on the unscaled data. So income, in the hundreds, outweighs everything else. The three groups are just income bands: 649 customers around 31, 183 around 84, and 18 around 227 (in thousands). Age, debt and defaults barely matter. The silhouette score was 0.69, which looks good, but only because income alone splits the customers so easily.</p>
+      <figure><img src="screenshots/u6_income_bands.png" alt="Age against income, coloured by k-means group: the three groups form horizontal income bands" loading="lazy"><figcaption>The demo&rsquo;s three groups: horizontal income bands.</figcaption></figure>
+      <p>For the seminar tasks, I clustered the iris, wine and weather data. The wine result is in my takeaway above.</p>
+      </div>
       <h3>Unit 7: Artificial neural networks</h3>
       <p>One neuron draws one straight line, and XOR needs a hidden layer. The lecturecast&rsquo;s XOR network had no bias and didn&rsquo;t learn from its own weights. My deep learning model is this idea: a small network on top of the user and movie lists. <em>(Outcome 3)</em></p>
       <h3>Unit 8: Training a neural network</h3>
