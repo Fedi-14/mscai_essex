@@ -62,9 +62,11 @@
         <figcaption>Newer pandas stops at the car brand, twice.</figcaption>
       </figure>
       <p>The steps follow Unit 3. The heatmap shows what moves with CO&#8322;: fuel consumption (0.89) and engine size (0.87). Then a straight line is fitted on engine size. What is new is testing that line on cars it has not seen.</p>
+      <figure><img src="screenshots/u4_heatmap.png" alt="Correlation heatmap: CO2 emissions correlate 0.89 with fuel consumption and 0.87 with engine size" loading="lazy"><figcaption>After the fix: what moves with CO&#8322;.</figcaption></figure>
       <p>That test was broken. The file&rsquo;s saved output shows an average error of 9,933 g/km, for cars that emit 100 to 500. The model was given the wrong column to predict from. Fixed, the error was 24 g/km.</p>
       <p>The last part fits a curve to China&rsquo;s GDP, but the module did not give that file, so I stopped there.</p>
-      <p><strong>Tasks A and B.</strong> I compared each country&rsquo;s population with its GDP per person, 2001 to 2020. There is almost no link: r = &minus;0.07, and the line explains 0.5%.</p>
+      <p><strong>Tasks A and B.</strong> First the data. The GDP file stops at 2020, so I used 2001 to 2020. Both files mix countries with groups like &ldquo;World&rdquo;, so I removed the groups. I worked out GDP per person year by year, then took the average. For missing values, I kept countries with at least 15 of the 20 years: 203 kept, 14 dropped.</p>
+      <p>Then the results. Between population and GDP per person, Pearson r is &minus;0.07: almost no link. On the plot, China and India sit far to the right and hide the pattern. On log scales, small countries look slightly richer per person (r = &minus;0.30). The regression line explains 0.5%, and on countries it had not seen, it did worse than just guessing the average.</p>
       </div>
       <h3>Unit 5: Clustering</h3>
       <div class="task">
