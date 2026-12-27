@@ -53,6 +53,17 @@
       <p>Correlation is not causation, and a line only works inside the data it learnt from. Least squares makes the squared errors as small as possible. My two models learn the same way. <em>(Outcome 3)</em></p>
       <h3>Unit 4: Linear regression with scikit-learn</h3>
       <p>The seminar&rsquo;s first model explained 51% of the differences in GDP. It looked like a result. But the gaps had been filled with averages that included rows like &ldquo;World&rdquo; and income groups, which even gave Aruba 28 million people. Without those rows, it fell to 21%, and with GDP per person the link almost disappeared. A model seems great until it is challenged. I now check what is in the data before I trust a score. <em>(Outcomes 2, 3)</em></p>
+            <div class="task">
+      <h4>e-Portfolio task</h4>
+      <p><strong>Seminar preparation: the fuel consumption demo.</strong> I ran the demo step by step. Two cells stopped at once: newer pandas no longer skips text columns like the car brand, so I told it to use numbers only.</p>
+      <figure>
+        <img src="screenshots/u4_error_1.png" alt="ValueError: could not convert string to float: ACURA, from df.corr()" loading="lazy">
+        <img src="screenshots/u4_error_2.png" alt="The same ValueError in the heatmap cell" loading="lazy" style="margin-top:8px">
+        <figcaption>Newer pandas stops at the car brand, twice.</figcaption>
+      </figure>
+      <p>Then the evaluation gave an average error of 9,933 g/km, for cars that emit between about 100 and 500. The model had been trained on engine sizes, but it was asked to predict from the CO&#8322; values. The lecturer&rsquo;s own saved output shows the same numbers. Fixed, the error fell to 23 g/km, with an R&sup2; of 0.78.</p>
+      <p>The demo&rsquo;s last part fits a curve to China&rsquo;s GDP, but the module did not provide that file, so I stopped at the linear part. Tasks A and B are in my Unit 4 takeaway above.</p>
+      </div>
       <h3>Unit 5: Clustering</h3>
       <div class="task">
       <h4>e-Portfolio task</h4>
