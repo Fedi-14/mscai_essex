@@ -144,11 +144,21 @@
 
       <h3>Unit 10: CNNs in practice</h3>
       <p>One run is not a result. Changing only the seed moved my score from 70.8% to 67.3% on average over 3 seeds. Darker images dropped it from 69.6% to 55.6%. This is why my project only trusts a gap that holds on every fold. <em>(Outcomes 2, 3)</em></p>
-      
+      <div class="task">
+      <h4>e-Portfolio task</h4>
+      <p><strong>Seminar preparation: testing a CNN with my own images.</strong> The reading is the CNN Explainer, a page that shows a small CNN layer by layer: the filters, ReLU, then pooling. I rebuilt that same model and trained it on the authors&rsquo; photos, 10 classes. It got about 70% right.</p>
+      <p>Then my own images. Similar things worked, more or less: a coffee cup came out as an espresso, a motorbike as a sports car. But a flower came out as an orange, at 71%. The model has 10 answers, and it always picks one, even when none fits.</p>
+      <p>I also made the photos darker. At 40% brightness, it dropped from 69.6% to 55.6% right.</p>
+      </div>
       
       <h3>Unit 11: Model selection and evaluation</h3>
       <p>Accuracy can lie. A model that always said &ldquo;no&rdquo; scored 98.5% accuracy and an F1 of 0. The metric has to match the question, and the cost of each kind of error. <em>(Outcome 3)</em></p>
-      
+      <div class="task">
+      <h4>e-Portfolio task</h4>
+      <p><strong>Model performance measurement.</strong> The brief asks to change the settings and watch AUC and R&sup2;. First I ran the notebook as it was. Two cells crashed, and the breast cancer score (AUC 0.995) was measured on the same data the model had learnt from. So I tested everything on new data, with 5 folds.</p>
+      <p>That changed the picture. Making the model fit harder pushed its score on the training data to 0.9999, but on new data it went down, from 0.996 to 0.987. For R&sup2;, a curve explained 86% of its training data, and then scored &minus;9.4 on new data: far worse than just guessing the average. A straight line did better, at 0.49.</p>
+      <p>And AUC can&rsquo;t pick where to draw the line between yes and no. The AUC stayed the same, but the missed cancers went from 1 to 10. What a miss costs should decide that.</p>
+      </div>
       
       <h3>Unit 12: Industry 4.0 and machine learning</h3>
       <p>Many published fault-detection results leak test data into training (Vieira et al., 2025), the same trap as the missing test line I caught in my own project. <em>(Outcomes 1, 3)</em></p>
