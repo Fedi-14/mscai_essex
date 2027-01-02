@@ -45,8 +45,12 @@
     <section id="units">
       <h2>Units</h2>
       <p>This is far from all I learned. Here is the one idea I would keep from each unit.</p>
+      
+      
       <h3>Unit 1: Introduction to machine learning</h3>
       <p>A program learns from examples instead of rules written by hand. In supervised learning, the answer is in the data, and my project is exactly that: the models learn from 100,000 ratings people already gave. The first seminar is also where I met Jupyter notebooks, the tool I used in every unit after. <em>(Outcomes 2, 3)</em></p>
+      
+      
       <h3>Unit 2: Exploratory data analysis</h3>
       <p>In the seminar, we explored the Auto MPG data live in a notebook, and the notebook itself impressed me: code, results and notes in one place. The data looked complete: <code>isnull()</code> found 0 missing values. Then horsepower turned out to be stored as text, and 6 rows held a &ldquo;?&rdquo;. Missing data can hide as a value. In my project, the first look showed a table 93.7% empty, and that shaped everything after. <em>(Outcome 2)</em></p>
       <div class="task">
@@ -58,8 +62,12 @@
       <p>The scatter plot shows the shape behind that number. The link is curved, not straight. And 7 diesel cars sit far above the rest: 37.7 miles per gallon against 23.2.</p>
       <p>Last, origin. The file already uses numbers: America 1, Europe 2, Asia 3. So I gave them names for the charts. Its average, 1.58, means nothing. It is a code, not an amount.</p>
       </div>
+      
+      
       <h3>Unit 3: Correlation and regression</h3>
       <p>Correlation is not causation, and a line only works inside the data it learnt from. Least squares makes the squared errors as small as possible. My two models learn the same way. <em>(Outcome 3)</em></p>
+      
+      
       <h3>Unit 4: Linear regression with scikit-learn</h3>
       <p>The seminar&rsquo;s first model explained 51% of the differences in GDP. It looked like a result. But the gaps had been filled with averages that included rows like &ldquo;World&rdquo; and income groups, which even gave Aruba 28 million people. Without those rows, it fell to 21%, and with GDP per person the link almost disappeared. A model seems great until it is challenged. I now check what is in the data before I trust a score. <em>(Outcomes 2, 3)</em></p>
       <div class="task">
@@ -77,6 +85,8 @@
       <p><strong>Tasks A and B.</strong> First the data. The GDP file stops at 2020, so I used 2001 to 2020. Both files mix countries with groups like &ldquo;World&rdquo;, so I removed the groups. I worked out GDP per person year by year, then took the average. For missing values, I kept countries with at least 15 of the 20 years: 203 kept, 14 dropped.</p>
       <p>Then the results. Between population and GDP per person, Pearson r is &minus;0.07: almost no link. On the plot, China and India sit far to the right and hide the pattern. On log scales, small countries look slightly richer per person (r = &minus;0.30). The regression line explains 0.5%, and on countries it had not seen, it did worse than just guessing the average.</p>
       </div>
+      
+      
       <h3>Unit 5: Clustering</h3>
       <p>Similar means close, and close depends on how you measure distance. I worked out Jaccard by hand. Recommenders use the same idea: suggest what similar users liked. <em>(Outcome 3)</em></p>
       <div class="task">
@@ -87,6 +97,8 @@
       Jim, Mary: (1 + 2) / (1 + 1 + 2) = 0.75</p>
       <p>Jack and Mary are the most alike. Counting the shared &ldquo;no&rdquo; results too would make everyone look closer than they are.</p>
       </div>
+      
+      
       <h3>Unit 6: Clustering with Python</h3>
       <p>A good score can point to the wrong answer. In the seminar, the scores preferred the wine grouping that matched the real labels far worse (70% against 97%). In our team project, I left out a feature with a higher silhouette (0.52 against 0.46), because its groups were just yes/no combinations. <em>(Outcomes 3, 4)</em></p>
       <div class="task">
@@ -96,8 +108,18 @@
       <figure><img src="screenshots/u6_income_bands.png" alt="Age against income, coloured by k-means group: the three groups form horizontal income bands" loading="lazy"><figcaption>The demo&rsquo;s three groups: horizontal income bands.</figcaption></figure>
       <p>For the seminar tasks, I clustered the iris, wine and weather data. The wine result is in my takeaway above.</p>
       </div>
+      
+      
       <h3>Unit 7: Artificial neural networks</h3>
       <p>One neuron draws one straight line, and XOR needs a hidden layer. The lecturecast&rsquo;s XOR network had no bias and didn&rsquo;t learn from its own weights. My deep learning model is this idea: a small network on top of the user and movie lists. <em>(Outcome 3)</em></p>
+      <div class="task">
+      <h4>e-Portfolio task</h4>
+      <p><strong>Perceptron activities.</strong> I watched the lecturecast and ran the 3 notebooks in order.</p>
+      <p>Ex1 is one neuron: it multiplies each input by its weight, adds them up, and fires if the sum reaches 1. That edge is hard. With weights 0.5 and 0.5 it fires on (1, 1). With 0.49 and 0.5, it doesn&rsquo;t.</p>
+      <p>Ex2 learns the AND rule by itself, and from weights of 0 it gets all 4 cases right. But the lecturecast uses the size of the error, not its sign. So I started the weights too high, at 1.25. With the sign, it fixed itself in 4 rounds. Without it, the weights kept growing: 11.25 after 100 rounds.</p>
+      <p>Ex3 adds a hidden layer, because XOR can&rsquo;t be split with one straight line. The notebook crashed on a wrong name and never trained. Fixed, it got all 4 cases right. But the lecturecast&rsquo;s network has no bias: in my rebuild, it got stuck in 4 of 20 random starts. With a bias, never.</p>
+      </div>
+      
       <h3>Unit 8: Training a neural network</h3>
       <p>Training is walking down the error, step by step. In the seminar task, my matrix factorisation beat the simple baseline on stars but lost to plain popularity on the top 10. My final project found the same thing again, on all 5 folds. <em>(Outcome 3)</em></p>
       <div class="task">
@@ -106,12 +128,20 @@
       <p>My own project asks the same question for movie recommendations. I compared a classical model with a neural network, on the same data. The neural network was not better, it was slower (50 to 90 seconds per fold on my laptop), and it was not easier to explain.</p>
       <p><strong>Seminar Task 2: explaining a model.</strong> A recommender decides which movies a person sees first. If nobody can say why, the person cannot question it, and a habit like always pushing popular movies stays hidden. In my project, I used SHAP on a simpler copy of each model. Both cared most about the movie&rsquo;s average rating, then the user&rsquo;s. But SHAP explains the copy, not the real model, and they don&rsquo;t always agree: for one rating, my model said 3.6 and its copy 4.0. So at work, I would always show how well an explanation fits, and one case where it gets it wrong.</p>
       </div>
+      
+      
       <h3>Unit 9: Convolutional neural networks</h3>
       <p>A model can be wrong and very sure of itself: 204 of my CNN&rsquo;s 1,145 mistakes came with over 90% confidence. Facial recognition shows what that costs when errors differ between groups (Wall, 2019). <em>(Outcomes 1, 3)</em></p>
+      
+      
       <h3>Unit 10: CNNs in practice</h3>
       <p>One run is not a result. Changing only the seed moved my score from 70.8% to 67.3% on average over 3 seeds. Darker images dropped it from 69.6% to 55.6%. This is why my project only trusts a gap that holds on every fold. <em>(Outcomes 2, 3)</em></p>
+      
+      
       <h3>Unit 11: Model selection and evaluation</h3>
       <p>Accuracy can lie. A model that always said &ldquo;no&rdquo; scored 98.5% accuracy and an F1 of 0. The metric has to match the question, and the cost of each kind of error. <em>(Outcome 3)</em></p>
+      
+      
       <h3>Unit 12: Industry 4.0 and machine learning</h3>
       <p>Many published fault-detection results leak test data into training (Vieira et al., 2025), the same trap as the missing test line I caught in my own project. <em>(Outcomes 1, 3)</em></p>
     </section>
