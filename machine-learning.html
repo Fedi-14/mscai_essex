@@ -29,9 +29,9 @@
       <h2>Main takeaways</h2>
       <p>Four things stay with me from this module.</p>
       <p>First, a model seems great until it is challenged. In the Unit 2 seminar, the data showed no missing values until the &ldquo;?&rdquo; hiding in 6 rows appeared. In the Unit 4 seminar, a model explained 51% of GDP until the grouped rows were removed: then 21%. I saw the same thing in almost every unit, and in my own project.</p>
-      <p>Second, a metric answers one question, so I choose it from what the system does. My best model guessed stars closest, but a recommender shows a top 10, and there plain popularity did better.</p>
+      <p>Second, I pick the metric from what the system actually does.. My best model guessed stars closest, but a recommender shows a top 10, and there plain popularity did better.</p>
       <p>Third, know your data before choosing a model. In my project, a table 93.7% empty decided much of what came after.</p>
-      <p>Fourth, the same habits work in a team and alone: as project lead in the team project, and then on my own, I pinned versions, kept a decision log and wrote down every problem.</p>
+      <p>Fourth, the same habits work in a team and alone: as project lead in the team project, and then on my own, I fixed the library versions, kept a log of decisions, and wrote down every problem.</p>
       <h3>Learning outcomes</h3>
       <table>
         <tr><th>Outcome</th><th>Evidence</th></tr>
@@ -65,7 +65,7 @@
       
       
       <h3>Unit 3: Correlation and regression</h3>
-      <p>Correlation is not causation, and a line only works inside the data it learnt from. Least squares makes the squared errors as small as possible. My two models learn the same way. <em>(Outcome 3)</em></p>
+      <p>Correlation is notTwo things moving together doesn't mean one causes the other. And a line only works inside the data it learnt from. It's drawn to make the squared errors as small as possible, and my two models learn the same way. <em>(Outcome 3)</em></p>
       
       
       <h3>Unit 4: Linear regression with scikit-learn</h3>
@@ -111,7 +111,7 @@
       
       
       <h3>Unit 7: Artificial neural networks</h3>
-      <p>One neuron draws one straight line, and XOR needs a hidden layer. The lecturecast&rsquo;s XOR network had no bias and didn&rsquo;t learn from its own weights. My deep learning model is this idea: a small network on top of the user and movie lists. <em>(Outcome 3)</em></p>
+      <p>One neuron draws one straight line, and XOR needs a hidden layer. The lecturecast&rsquo;s XOR network had no bias, and it only showed one pass, never the training. My deep learning model is this idea: a small network on top of the user and movie lists. <em>(Outcome 3)</em></p>
       <div class="task">
       <h4>e-Portfolio task</h4>
       <p><strong>Perceptron activities.</strong> I watched the lecturecast and ran the 3 notebooks in order.</p>
@@ -125,7 +125,7 @@
       <div class="task">
       <h4>e-Portfolio task</h4>
       <p><strong>Seminar Task 1: comparing models.</strong> Yu et al. (2024) try to predict the cost of delivering an order. They test a deep learning model against four classical ones, on the same data. Their tables say the deep learning model wins, with an R² of 0.96. That number made me curious, so I read closely. The text quotes the training results as test results, and mixes up the models&rsquo; names. The last layer of their network cannot even output a cost. So I don&rsquo;t trust the win.</p>
-      <p>My own project asks the same question for movie recommendations. I compared a classical model with a neural network, on the same data. The neural network was not better, it was slower (50 to 90 seconds per fold on my laptop), and it was not easier to explain.</p>
+      <p>My own project asks the same question for movie recommendations. I compared a classical model with a neural network, on the same data. The neural network was not better, it took 50 to 90 seconds per fold to train on my laptop, and it was not easier to explain.</p>
       <p><strong>Seminar Task 2: explaining a model.</strong> A recommender decides which movies a person sees first. If nobody can say why, the person cannot question it, and a habit like always pushing popular movies stays hidden. In my project, I used SHAP on a simpler copy of each model. Both cared most about the movie&rsquo;s average rating, then the user&rsquo;s. But SHAP explains the copy, not the real model, and they don&rsquo;t always agree: for one rating, my model said 3.6 and its copy 4.0. So at work, I would always show how well an explanation fits, and one case where it gets it wrong.</p>
       </div>
       
@@ -161,7 +161,7 @@
       </div>
       
       <h3>Unit 12: Industry 4.0 and machine learning</h3>
-      <p>Many published fault-detection results leak test data into training (Vieira et al., 2025), the same trap as the missing test line I caught in my own project. <em>(Outcomes 1, 3)</em></p>
+      <p>Many published results on spotting machine faults let test data slip into training (Vieira et al., 2025). It&rsquo;s the same trap as the missing test line I caught in my own project. <em>(Outcomes 1, 3)</em></p>
     </section>
   </main>
 </div>
